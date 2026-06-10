@@ -1,0 +1,134 @@
+.app {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  margin-bottom: 10px;
+  color: #202124;
+}
+
+.header p {
+  color: #5f6368;
+  font-size: 18px;
+}
+
+.form-section,
+.movies-section {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.form-section h2,
+.movies-section h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #202124;
+}
+
+.movie-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.movie-form input,
+.movie-form textarea {
+  padding: 12px 14px;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.movie-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.movie-form input:focus,
+.movie-form textarea:focus {
+  outline: none;
+  border-color: #646cff;
+}
+
+.movie-form button {
+  padding: 12px;
+  background-color: #646cff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.movie-form button:hover {
+  background-color: #535bf2;
+}
+
+.movies-list {
+  display: grid;
+  gap: 16px;
+}
+
+.movie-card {
+  background-color: #f8f9fa;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.movie-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.movie-card h3 {
+  margin: 0 0 10px;
+  color: #202124;
+}
+
+.movie-card-header span {
+  background-color: #646cff;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.movie-card p {
+  margin: 8px 0;
+  color: #3c4043;
+}
+
+.delete-button {
+  margin-top: 12px;
+  padding: 9px 12px;
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background-color: #b91c1c;
+}
+
+.empty-message {
+  color: #5f6368;
+  text-align: center;
+}
